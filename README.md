@@ -1,9 +1,9 @@
 # Equality cases and every-copy results for the Werner endpoint inequality
 
-Programs and Lean 4 proofs for version 3 of the paper of this title. The paper and the full verification packages are
+Programs and Lean 4 proofs for version 4 of the paper of this title. The paper and the full verification packages are
 on Zenodo:
 
-- version 3: https://doi.org/10.5281/zenodo.23992370
+- version 4: https://doi.org/10.5281/zenodo.25668348
 - all versions: https://doi.org/10.5281/zenodo.23718036
 
 Each directory below is one package of that record, unpacked. The certificate files of `release_commonplane` (`*.pkl`)
@@ -23,7 +23,7 @@ README describes. In `release_lean_commonplane`, build with `./build_sequential.
 it also gives the memory and time the build needs.
 
 `release_commonplane` needs its certificate files, so check it from the archive. Download `release_commonplane.tar.gz`
-from the [v3 release](https://github.com/tejasvi/werner-endpoint/releases/tag/v3) of this repository or from Zenodo,
+from the [v4 release](https://github.com/tejasvi/werner-endpoint/releases/tag/v4) of this repository or from Zenodo,
 compare its SHA-256 with the list in the release notes, unpack it and follow its README:
 
     sha256sum release_commonplane.tar.gz
